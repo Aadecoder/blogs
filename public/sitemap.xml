@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://aadecoder.github.io/blogs</loc></url>
+  <url><loc>https://aadecoder.github.io/blogs/about</loc></url>
+  <url><loc>https://aadecoder.github.io/blogs/search</loc></url>
+  <url><loc>https://aadecoder.github.io/blogs/tags</loc></url>
+  <url><loc>https://aadecoder.github.io/blogs/post/bare-metal-arduino</loc></url>
+  <url><loc>https://aadecoder.github.io/blogs/tags/arduino</loc></url>
+  <url><loc>https://aadecoder.github.io/blogs/tags/bare-metal</loc></url>
+  <url><loc>https://aadecoder.github.io/blogs/tags/c</loc></url>
+  <url><loc>https://aadecoder.github.io/blogs/tags/low-level</loc></url>
+  <url><loc>https://aadecoder.github.io/blogs/tags/technical</loc></url>
+</urlset>

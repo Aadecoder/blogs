@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+<channel>
+  <title>Aadecoder Blogs</title>
+  <link>https://aadecoder.github.io/blogs</link>
+  <description>Technical notes on Linux, embedded systems, robotics, and programming.</description>
+  <language>en-us</language>
+  <lastBuildDate>Wed, 03 Jun 2026 07:38:18 GMT</lastBuildDate>
+<item>
+  <title>Bare-Metal Arduino</title>
+  <link>https://aadecoder.github.io/blogs/post/bare-metal-arduino</link>
+  <guid>https://aadecoder.github.io/blogs/post/bare-metal-arduino</guid>
+  <pubDate>Sun, 03 May 2026 00:00:00 GMT</pubDate>
+  <description>A beginner guide to bare-metal arduino programming.</description>
+  <enclosure url="https://aadecoder.github.io/blogs/images/arduino.webp" type="image/svg+xml" />
+</item>
+</channel>
+</rss>

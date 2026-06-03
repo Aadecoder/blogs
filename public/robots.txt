@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aadecoder.github.io/blogs/sitemap.xml

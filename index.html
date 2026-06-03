@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <meta
+      name="description"
+      content="A minimalist technical blog by Aadecoder about Linux, embedded systems, robotics, programming, and project writeups."
+    />
+    <meta property="og:title" content="Aadecoder Blogs" />
+    <meta property="og:description" content="Terminal-flavored notes on systems, robotics, and software." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://aadecoder.github.io/blogs" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>Aadecoder Blogs</title>
+    <link rel="icon" type="image/svg+xml" href="/blogs/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        var key = "aadecoder-theme-v2";
+        var saved = null;
+
+        try {
+          saved = localStorage.getItem(key);
+        } catch (error) {
+          saved = null;
+        }
+
+        var theme = saved === "light" || saved === "dark" ? saved : "dark";
+        document.documentElement.classList.toggle("dark", theme === "dark");
+        document.documentElement.style.colorScheme = theme;
+      })();
+    </script>
+    <script>
+      window.__aadecoderTailwindConfig = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            fontFamily: {
+              mono: ["JetBrains Mono", "ui-monospace", "SFMono-Regular", "Menlo", "monospace"]
+            },
+            colors: {
+              terminal: {
+                black: "#080a0c",
+                panel: "#0f1317",
+                line: "#2a3037",
+                green: "#7ee787",
+                amber: "#f7c66f",
+                cyan: "#82d8ff"
+              }
+            }
+          }
+        }
+      };
+      window.tailwind = window.tailwind || {};
+      window.tailwind.config = window.__aadecoderTailwindConfig;
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      window.tailwind.config = window.__aadecoderTailwindConfig;
+    </script>
+  </head>
+  <body
+    class="min-h-screen bg-stone-50 font-mono text-zinc-950 antialiased selection:bg-emerald-300 selection:text-zinc-950 dark:bg-terminal-black dark:text-zinc-100"
+  >
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
