@@ -5,7 +5,7 @@
   <link>https://aadecoder.github.io/blogs</link>
   <description>Technical notes on Linux, embedded systems, robotics, and programming.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 03 Jun 2026 07:38:18 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 03 Jun 2026 09:02:14 GMT</lastBuildDate>
 <item>
   <title>Bare-Metal Arduino</title>
   <link>https://aadecoder.github.io/blogs/post/bare-metal-arduino</link>
@@ -13,6 +13,14 @@
   <pubDate>Sun, 03 May 2026 00:00:00 GMT</pubDate>
   <description>A beginner guide to bare-metal arduino programming.</description>
   <enclosure url="https://aadecoder.github.io/blogs/images/arduino.webp" type="image/svg+xml" />
+</item>
+<item>
+  <title>My Linux Experience so far...</title>
+  <link>https://aadecoder.github.io/blogs/post/my-linux-experience</link>
+  <guid>https://aadecoder.github.io/blogs/post/my-linux-experience</guid>
+  <pubDate>Sun, 03 May 2026 00:00:00 GMT</pubDate>
+  <description>My experience tinkering and living in the linux land.</description>
+  <enclosure url="https://aadecoder.github.io/blogs/images/linux-logo.jpg" type="image/svg+xml" />
 </item>
 </channel>
 </rss>

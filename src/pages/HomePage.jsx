@@ -5,7 +5,7 @@ import { useSeo } from "../lib/seo.js";
 
 export default function HomePage() {
   const featuredPosts = posts.filter((post) => post.featured).slice(0, 3);
-  const recentPosts = posts.slice(0, 6);
+  const recentPosts = posts;
 
   useSeo({
     title: "Aditya Rajput Blogs",
@@ -74,8 +74,8 @@ export default function HomePage() {
       ) : null}
 
       <section>
-        <SectionHeading command="ls -t content/blogs | head" title="Recent Posts">
-          Fresh notes sorted by publication date.
+        <SectionHeading command="ls -t content/blogs | head" title="All Posts">
+          Everything I wrote so far
         </SectionHeading>
         <div className="grid gap-4">
           {recentPosts.map((post) => (
